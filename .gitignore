@@ -217,6 +217,6 @@ __marimo__/
 # Nebenkosten-calc: private data & generated output
 data/config.yaml
 data/readings.yaml
-forecast.png
-forecast.pdf
-forecast_report.pdf
+/forecast.png
+/forecast.pdf
+/forecast_report.pdf

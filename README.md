@@ -5,6 +5,8 @@
 
 Utility cost (Nebenkosten) calculator and forecaster for shared flats (WGs) in Germany. Reads meter readings from YAML files, forecasts annual electricity and district heating costs with confidence intervals, and generates a comprehensive PDF report.
 
+![Forecast Chart](.github/forecast.png)
+
 ## What it does
 
 - **Forecasts** full-year electricity and Fernwaerme consumption from partial meter readings
