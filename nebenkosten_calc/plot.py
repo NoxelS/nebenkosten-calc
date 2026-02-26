@@ -70,50 +70,51 @@ def _next_month_start(year: int, month: int) -> datetime.date:
 
 def _paint_seasonal_gradient(
     ax: plt.Axes,  # type: ignore[name-defined]
-    billing_start: datetime.date,
-    billing_end: datetime.date,
 ) -> None:
     """Paint a very subtle winter-blue to summer-orange gradient behind a subplot.
 
     Renders a seasonal colour gradient directly on the given axes using imshow,
-    clipped to the data area.  Saves and restores axis limits so the gradient
-    does not alter the visible range.
+    spanning the full visible x-axis range.  Saves and restores axis limits so
+    the gradient does not alter the visible range.
 
     Winter months (Dec-Feb) shade bluish; summer months (Jun-Aug) shade orangeish.
     """
-    n_days = (billing_end - billing_start).days
+    xlim = ax.get_xlim()
+    ylim = ax.get_ylim()
+    x0_num, x1_num = xlim
+
+    # Convert matplotlib date numbers to datetime.date for day-of-year calc
+    plot_start = mdates.num2date(x0_num).date()
+    plot_end = mdates.num2date(x1_num).date()
+    n_days = (plot_end - plot_start).days
     if n_days <= 0:
         return
 
     summer_peak_doy = 196  # approx mid-July
     intensities = np.zeros(n_days)
     for i in range(n_days):
-        day = billing_start + datetime.timedelta(days=i)
+        day = plot_start + datetime.timedelta(days=i)
         doy = day.timetuple().tm_yday
         intensities[i] = 0.5 * (1.0 + np.cos(2.0 * np.pi * (doy - summer_peak_doy) / 365.25))
 
     cmap = mcolors.LinearSegmentedColormap.from_list("season", [_GRADIENT_WINTER, _GRADIENT_SUMMER])
     gradient = intensities.reshape(1, -1)
 
-    x0 = mdates.date2num(billing_start)
-    x1 = mdates.date2num(billing_end)
-    y0, y1 = ax.get_ylim()
-    xlim = ax.get_xlim()
-
+    y0, y1 = ylim
     ax.imshow(
         gradient,
         aspect="auto",
         cmap=cmap,
         vmin=0,
         vmax=1,
-        extent=[x0, x1, y0, y1],
+        extent=[x0_num, x1_num, y0, y1],
         alpha=0.22,
         zorder=-10,
         interpolation="bilinear",
     )
     # Restore limits -- imshow can alter them
     ax.set_xlim(xlim)
-    ax.set_ylim(y0, y1)
+    ax.set_ylim(ylim)
 
 
 # ---------------------------------------------------------------------------
@@ -864,8 +865,8 @@ def save_plot(
     # ── Paint seasonal background gradient ──────────────────────────────────
     # Paint on the twinx axes which sit behind the main axes (zorder - 1).
     # Both main + twinx have facecolor="none" so the gradient shows through.
-    _paint_seasonal_gradient(ax_cw, billing_start, billing_end)
-    _paint_seasonal_gradient(ax_hdd, billing_start, billing_end)
+    _paint_seasonal_gradient(ax_cw)
+    _paint_seasonal_gradient(ax_hdd)
 
     # ── Methodology text below each subplot (plain text, no box) ────────────
     # Position relative to each subplot's axes using blended transform:
