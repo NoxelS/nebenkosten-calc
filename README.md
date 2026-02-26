@@ -9,4 +9,3 @@
 WG Repo
 
 - **Github repository**: <https://github.com/NoxelS/nebenkosten-calc/>
-

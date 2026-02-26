@@ -30,4 +30,3 @@ repos:
     hooks:
       - id: vulture
         args: ["--min-confidence", "80"]
-

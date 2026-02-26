@@ -1,0 +1,1068 @@
+style.
+  @page {
+    margin: 1.5cm 1.5cm 2cm 1.5cm;
+    @bottom-center {
+      content: "Page " counter(page) " / " counter(pages);
+      font-family: 'Arial', 'Helvetica', sans-serif;
+      font-size: 9pt;
+      color: #888;
+    }
+  }
+
+  body {
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    font-size: 10pt;
+    color: #333;
+    line-height: 1.5;
+  }
+
+  h1 {
+    color: #1a237e;
+    border-bottom: 3px solid #1a237e;
+    padding-bottom: 0.3em;
+    font-size: 22pt;
+    margin-top: 0;
+  }
+
+  h2 {
+    color: #283593;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 0.2em;
+    margin-top: 1.8em;
+    font-size: 14pt;
+  }
+
+  h3 {
+    color: #3949ab;
+    margin-top: 1.2em;
+    font-size: 12pt;
+  }
+
+  .subtitle {
+    font-size: 12pt;
+    color: #666;
+    margin-top: 0.2em;
+    margin-bottom: 1.5em;
+  }
+
+  p.prose {
+    margin: 0.6em 0;
+    line-height: 1.65;
+    font-size: 10pt;
+    color: #444;
+  }
+
+  .callout {
+    background: #e8eaf6;
+    border-left: 4px solid #3949ab;
+    padding: 0.8em 1.2em;
+    margin: 1em 0;
+    border-radius: 0 4px 4px 0;
+    font-size: 10pt;
+    line-height: 1.6;
+    color: #333;
+  }
+
+  .callout-green {
+    background: #e8f5e9;
+    border-left: 4px solid #2e7d32;
+    padding: 0.8em 1.2em;
+    margin: 1em 0;
+    border-radius: 0 4px 4px 0;
+    font-size: 10pt;
+    line-height: 1.6;
+    color: #333;
+  }
+
+  .callout-amber {
+    background: #fff8e1;
+    border-left: 4px solid #f9a825;
+    padding: 0.8em 1.2em;
+    margin: 1em 0;
+    border-radius: 0 4px 4px 0;
+    font-size: 10pt;
+    line-height: 1.6;
+    color: #333;
+  }
+
+  .meta-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1em;
+  }
+  .meta-table td {
+    padding: 4px 12px;
+    border: none;
+    vertical-align: top;
+  }
+  .meta-table .label {
+    font-weight: bold;
+    color: #555;
+    width: 180px;
+    white-space: nowrap;
+  }
+
+  .progress-bar-container {
+    background: #e0e0e0;
+    border-radius: 4px;
+    height: 18px;
+    width: 100%;
+    margin: 4px 0;
+  }
+  .progress-bar-fill {
+    background: linear-gradient(90deg, #42a5f5, #1e88e5);
+    height: 100%;
+    border-radius: 4px;
+    text-align: center;
+    color: white;
+    font-size: 9pt;
+    font-weight: bold;
+    line-height: 18px;
+  }
+
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.8em 0;
+    font-size: 9.5pt;
+  }
+  table.data-table th {
+    background: #e8eaf6;
+    color: #283593;
+    padding: 6px 10px;
+    text-align: left;
+    border-bottom: 2px solid #c5cae9;
+    font-weight: bold;
+  }
+  table.data-table th.right {
+    text-align: right;
+  }
+  table.data-table td {
+    padding: 5px 10px;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  table.data-table td.right {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+  table.data-table tr.spacer td {
+    border-bottom: none;
+    padding: 2px 0;
+  }
+  table.data-table tr.total td {
+    font-weight: bold;
+    border-top: 2px solid #c5cae9;
+    background: #f5f5f5;
+  }
+  table.data-table tr.highlight td {
+    background: #e8f5e9;
+  }
+
+  .savings-positive {
+    color: #2e7d32;
+    font-weight: bold;
+  }
+  .savings-negative {
+    color: #c62828;
+    font-weight: bold;
+  }
+
+  .chart-container {
+    text-align: center;
+    margin: 1em 0;
+    page-break-inside: avoid;
+  }
+  .chart-container img {
+    max-width: 100%;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+  }
+
+  .config-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+  }
+  .config-card {
+    flex: 1 1 45%;
+    background: #fafafa;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 0.8em 1em;
+    min-width: 250px;
+  }
+  .config-card h4 {
+    margin: 0 0 0.5em 0;
+    color: #3949ab;
+    font-size: 11pt;
+  }
+  .config-card table {
+    width: 100%;
+    font-size: 9.5pt;
+  }
+  .config-card table td {
+    padding: 2px 6px;
+  }
+  .config-card .label {
+    color: #666;
+    width: 55%;
+  }
+  .config-card .value {
+    text-align: right;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.readings-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.6em 0;
+    font-size: 9pt;
+  }
+  table.readings-table th {
+    background: #eceff1;
+    color: #37474f;
+    padding: 5px 8px;
+    text-align: left;
+    border-bottom: 2px solid #b0bec5;
+    font-weight: bold;
+  }
+  table.readings-table th.right {
+    text-align: right;
+  }
+  table.readings-table td {
+    padding: 4px 8px;
+    border-bottom: 1px solid #eceff1;
+  }
+  table.readings-table td.right {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+  table.readings-table tr:nth-child(even) {
+    background: #fafafa;
+  }
+
+  .methodology-section {
+    background: #fafafa;
+    border-left: 3px solid #9e9e9e;
+    padding: 0.8em 1.2em;
+    margin: 1em 0;
+    font-size: 9.5pt;
+    color: #555;
+    line-height: 1.6;
+  }
+  .methodology-section h4 {
+    margin: 0 0 0.4em 0;
+    color: #616161;
+    font-size: 10pt;
+  }
+
+  .page-break {
+    page-break-before: always;
+  }
+
+  .footer-note {
+    margin-top: 2em;
+    font-size: 8.5pt;
+    color: #999;
+    text-align: center;
+    border-top: 1px solid #e0e0e0;
+    padding-top: 0.5em;
+  }
+
+
+//- ============================================================
+//- TITLE PAGE
+//- ============================================================
+
+h1 Nebenkosten Forecast Report
+
+p.subtitle Billing period: #{billing_start} to #{billing_end_display} (12 months)
+
+p.prose.
+  This report forecasts the total utility costs (electricity and district
+  heating) for the shared flat over the current billing year, based on
+  actual meter readings recorded so far. It compares the projected annual
+  consumption and cost against the amounts contracted with your energy
+  providers to estimate whether you will receive a refund or owe additional
+  charges at the end of the billing period.
+
+table.meta-table
+  tr
+    td.label Report generated
+    td #{generated_at}
+  tr
+    td.label Today
+    td #{today}
+  tr
+    td.label Tenants
+    td #{tenants}
+  tr
+    td.label Billing progress
+    td
+      .progress-bar-container
+        .progress-bar-fill(style="width: #{progress_pct_clamped}%") #{progress_pct}%
+      | #{elapsed_days} of #{total_days} days elapsed
+
+p.prose.
+  The further into the billing period we are, the more data the forecast
+  has to work with and the narrower the uncertainty band becomes. All
+  projections are shown as a range (Min / Expected / Max) to account for
+  seasonal variation and measurement uncertainty.
+
+
+//- ============================================================
+//- EXECUTIVE SUMMARY
+//- ============================================================
+
+h2 Executive Summary
+
+p.prose.
+  The table below shows the key question this report answers: how does
+  our projected actual consumption compare to the contracted amount, and
+  what does that mean financially for the WG and for each tenant?
+  A negative difference means we are consuming less than contracted, so
+  we can expect a refund. A positive difference would indicate an
+  additional payment at billing time.
+
+h3 Consumption: Forecast vs. Contracted
+
+table.data-table
+  thead
+    tr
+      th
+      th.right Electricity
+      th.right Heating
+      th.right Combined
+  tbody
+    tr
+      td Forecast consumption (expected)
+      td.right #{fmt_kwh(elec.forecast.expected_kwh)}
+      td.right #{fmt_kwh(heat.forecast.expected_kwh)}
+      td.right
+    tr
+      td Contracted consumption
+      td.right #{fmt_kwh(elec.contracted_kwh)}
+      td.right #{fmt_kwh(heat.contracted_kwh)}
+      td.right
+    tr.spacer
+      td
+      td
+      td
+      td
+    tr.total
+      td Difference (Forecast - Contracted)
+      td.right #{fmt_diff_kwh(elec.diff_kwh_exp)}
+      td.right #{fmt_diff_kwh(heat.diff_kwh_exp)}
+      td.right
+
+p.prose.
+  The consumption comparison above shows whether we are using more or less
+  energy than our contracts assume. Lower actual usage means the monthly
+  Abschlag (advance payment) is higher than necessary, resulting in a
+  refund at year-end settlement.
+
+h3 Financial Summary (WG Total)
+
+table.data-table
+  thead
+    tr
+      th
+      th.right Min
+      th.right Expected
+      th.right Max
+  tbody
+    tr
+      td Total forecast cost (full year)
+      td.right #{fmt_eur(combined.total_forecast_min)}
+      td.right #{fmt_eur(combined.total_forecast_exp)}
+      td.right #{fmt_eur(combined.total_forecast_max)}
+    tr
+      td Total contracted cost (full year)
+      td.right
+      td.right #{fmt_eur(combined.total_contracted)}
+      td.right
+    tr.spacer
+      td
+      td
+      td
+      td
+    tr.total
+      td Estimated savings (full year)
+      td.right.savings-positive #{fmt_diff_eur(combined.diff_min)}
+      td.right.savings-positive #{fmt_diff_eur(combined.diff_exp)}
+      td.right.savings-positive #{fmt_diff_eur(combined.diff_max)}
+    tr
+      td Savings (%)
+      td.right #{fmt_pct(combined.diff_pct_min)}
+      td.right #{fmt_pct(combined.diff_pct_exp)}
+      td.right #{fmt_pct(combined.diff_pct_max)}
+
+.callout-green
+  p.
+    <strong>What this means:</strong> The contracted cost is the total of all
+    monthly Abschlag payments made to your energy providers over the 12-month
+    billing period. The forecast cost is what you are projected to actually owe
+    based on real meter readings. The difference is the estimated refund (if
+    negative) or additional charge (if positive) at year-end settlement. The
+    Min/Expected/Max range reflects uncertainty in how the remaining months
+    will play out.
+
+h3 Per-Tenant Savings (1 of #{tenants}, equal split)
+
+p.prose.
+  Assuming all #{tenants} tenants split utility costs equally, the table below
+  shows what each person can expect to save (or owe additionally) and their
+  effective monthly cost compared to the current Abschlag.
+
+table.data-table
+  thead
+    tr
+      th
+      th.right Min
+      th.right Expected
+      th.right Max
+  tbody
+    tr.highlight
+      td Savings per person per year
+      td.right #{fmt_diff_eur(combined.diff_min_pt)}
+      td.right #{fmt_diff_eur(combined.diff_exp_pt)}
+      td.right #{fmt_diff_eur(combined.diff_max_pt)}
+    tr.highlight
+      td Savings per person per month
+      td.right #{fmt_diff_eur(combined.diff_min_ptpm)}
+      td.right #{fmt_diff_eur(combined.diff_exp_ptpm)}
+      td.right #{fmt_diff_eur(combined.diff_max_ptpm)}
+    tr.spacer
+      td
+      td
+      td
+      td
+    tr
+      td Effective cost per person per month
+      td.right #{fmt_eur(combined.min_ptpm)}
+      td.right #{fmt_eur(combined.exp_ptpm)}
+      td.right #{fmt_eur(combined.max_ptpm)}
+    tr
+      td Contracted cost per person per month
+      td.right
+      td.right #{fmt_eur(combined.contracted_ptpm)}
+      td.right
+
+p.prose.
+  The "effective cost per person per month" is what each tenant would
+  actually pay if the Abschlag were recalculated to match the forecast.
+  Compare this to the "contracted" amount to see the monthly over- or
+  under-payment.
+
+
+//- ============================================================
+//- FORECAST CHART
+//- ============================================================
+
+.page-break
+
+h2 Forecast Chart
+
+p.prose.
+  The chart below visualises the forecast for both electricity and heating.
+  Observed consumption (from meter readings) is shown as solid data points,
+  while the projected remainder of the year is shown with confidence bands
+  representing the Min/Expected/Max range. The contracted consumption level
+  is marked for comparison.
+
+.chart-container
+  img(src="#{chart_data}")
+
+p.prose.
+  The shaded bands represent the forecast uncertainty. As more meter readings
+  are collected throughout the year, the bands narrow because less of the year
+  needs to be projected. The chart helps identify seasonal patterns: heating
+  consumption peaks in winter months, while electricity may also show seasonal
+  variation due to the hot-water boiler component.
+
+
+//- ============================================================
+//- ELECTRICITY DETAIL
+//- ============================================================
+
+.page-break
+
+h2 Electricity -- Detailed Forecast
+
+p.prose.
+  This section breaks down the electricity forecast in detail. Electricity
+  consumption in a shared flat consists of two components: a relatively
+  constant base load (lighting, appliances, router, fridge) and a seasonal
+  boiler component (heating water for showers and washing). The boiler
+  uses more energy in winter when incoming cold-water temperatures are lower,
+  requiring more energy to reach the target hot-water temperature.
+
+p.prose.
+  The forecast models these two components separately. The base load is
+  projected at a constant daily rate, while the boiler component follows
+  monthly cold-water temperature curves. Three boiler-fraction scenarios
+  (#{fmt_bf(config.electricity.boiler_fraction_min)},
+  #{fmt_bf(config.electricity.boiler_fraction_avg)},
+  #{fmt_bf(config.electricity.boiler_fraction_max)})
+  determine how much of the total electricity goes to the boiler, creating
+  three independent projection centres. The overall Min and Max are then
+  determined by whichever scenario produces the lowest or highest total,
+  which may not correspond to the "min" or "max" boiler fraction label
+  depending on the time of year.
+
+each u in [elec]
+  h3 Consumption Forecast
+
+  table.data-table
+    thead
+      tr
+        th Forecast
+        th.right Min
+        th.right Expected
+        th.right Max
+    tbody
+      tr
+        td Observed consumption (#{u.obs_date_range})
+        td.right
+        td.right #{fmt_kwh(u.forecast.observed_kwh)}
+        td.right
+      tr
+        td Projected remainder (rest of year)
+        td.right #{fmt_kwh(u.projected_min_kwh)}
+        td.right #{fmt_kwh(u.forecast.projected_kwh)}
+        td.right #{fmt_kwh(u.projected_max_kwh)}
+      tr.spacer
+        td
+        td
+        td
+        td
+      tr.total
+        td Total forecast (full year)
+        td.right #{fmt_kwh(u.forecast.min_kwh)}
+        td.right #{fmt_kwh(u.forecast.expected_kwh)}
+        td.right #{fmt_kwh(u.forecast.max_kwh)}
+
+  p.prose.
+    The observed consumption above is the actual energy used so far, measured
+    from meter readings. The projected remainder estimates how much energy will
+    be consumed in the months that have not yet been metered. The full-year
+    total is the sum of both.
+
+  h3 Cost Breakdown
+
+  table.data-table
+    thead
+      tr
+        th Cost component
+        th.right Min
+        th.right Expected
+        th.right Max
+    tbody
+      tr
+        td Energy cost (consumption x Arbeitspreis)
+        td.right #{fmt_eur(u.forecast_energy_min)}
+        td.right #{fmt_eur(u.forecast_energy_exp)}
+        td.right #{fmt_eur(u.forecast_energy_max)}
+      tr
+        td + Grundpreis (annual base fee)
+        td.right
+        td.right #{fmt_eur(u.base_price_yearly)}
+        td.right
+      tr.total
+        td Total forecast cost
+        td.right #{fmt_eur(u.cost.min_eur)}
+        td.right #{fmt_eur(u.cost.expected_eur)}
+        td.right #{fmt_eur(u.cost.max_eur)}
+
+  p.prose.
+    Your electricity bill has two components: the Arbeitspreis
+    (#{fmt_price(u.price_per_kwh)}/kWh), which is charged per kilowatt-hour
+    consumed, and the Grundpreis (#{fmt_eur(u.base_price_yearly)}/year), a
+    fixed annual fee charged regardless of consumption. The total cost is the
+    sum of both.
+
+  h3 Contracted vs. Forecast
+
+  table.data-table
+    thead
+      tr
+        th Contracted (what you pay via Abschlag)
+        th.right Amount
+    tbody
+      tr
+        td Contracted consumption
+        td.right #{fmt_kwh(u.contracted_kwh)}
+      tr
+        td Energy cost at contracted consumption
+        td.right #{fmt_eur(u.contracted_energy_cost)}
+      tr
+        td + Grundpreis (annual base fee)
+        td.right #{fmt_eur(u.base_price_yearly)}
+      tr.total
+        td Total contracted cost
+        td.right #{fmt_eur(u.contracted_total_cost)}
+
+  .callout
+    p.
+      <strong>Understanding the contracted amount:</strong> When you sign up
+      with an electricity provider, they ask you to estimate your annual
+      consumption. Based on that estimate (#{fmt_kwh(u.contracted_kwh)} in
+      this case), they calculate a monthly Abschlag (advance payment). Over
+      12 months, those payments add up to the total contracted cost shown
+      above. At the end of the billing period, the provider compares your
+      actual consumption to the contracted amount and either refunds the
+      overpayment or charges the difference.
+
+  h3 Difference (Forecast - Contracted)
+
+  table.data-table
+    thead
+      tr
+        th
+        th.right Min
+        th.right Expected
+        th.right Max
+    tbody
+      tr
+        td Consumption difference
+        td.right #{fmt_diff_kwh(u.diff_kwh_min)}
+        td.right #{fmt_diff_kwh(u.diff_kwh_exp)}
+        td.right #{fmt_diff_kwh(u.diff_kwh_max)}
+      tr
+        td Cost difference
+        td.right #{fmt_diff_eur(u.diff_eur_min)}
+        td.right #{fmt_diff_eur(u.diff_eur_exp)}
+        td.right #{fmt_diff_eur(u.diff_eur_max)}
+      tr
+        td Difference vs. contracted (%)
+        td.right #{fmt_pct(u.diff_pct_min)}
+        td.right #{fmt_pct(u.diff_pct_exp)}
+        td.right #{fmt_pct(u.diff_pct_max)}
+
+  p.prose.
+    A negative cost difference means your actual electricity usage is
+    projected to cost less than what you are paying via the monthly
+    Abschlag. This translates to a refund at the end of the billing
+    period. The percentage shows how far off the contracted estimate
+    is from actual consumption.
+
+
+//- ============================================================
+//- HEATING DETAIL
+//- ============================================================
+
+.page-break
+
+h2 Heating (Fernwaerme) -- Detailed Forecast
+
+p.prose.
+  District heating (Fernwaerme) is used for space heating and is highly
+  seasonal: consumption is concentrated in the winter months (October
+  through March) and drops to near zero in summer. The forecast uses
+  Heating Degree Day (HDD) weights derived from German meteorological
+  data (DWD) and VDI 3807 standards to model this seasonality.
+
+p.prose.
+  Unlike electricity, where part of the consumption is constant year-round,
+  heating is almost entirely driven by outdoor temperature. Cold months
+  carry high HDD weights and contribute the bulk of the annual total,
+  while warm months contribute very little. This means the uncertainty
+  in the forecast depends heavily on whether the remaining unmetered
+  period includes winter months or not.
+
+each u in [heat]
+  h3 Consumption Forecast
+
+  table.data-table
+    thead
+      tr
+        th Forecast
+        th.right Min
+        th.right Expected
+        th.right Max
+    tbody
+      tr
+        td Observed consumption (#{u.obs_date_range})
+        td.right
+        td.right #{fmt_kwh(u.forecast.observed_kwh)}
+        td.right
+      tr
+        td Projected remainder (rest of year)
+        td.right #{fmt_kwh(u.projected_min_kwh)}
+        td.right #{fmt_kwh(u.forecast.projected_kwh)}
+        td.right #{fmt_kwh(u.projected_max_kwh)}
+      tr.spacer
+        td
+        td
+        td
+        td
+      tr.total
+        td Total forecast (full year)
+        td.right #{fmt_kwh(u.forecast.min_kwh)}
+        td.right #{fmt_kwh(u.forecast.expected_kwh)}
+        td.right #{fmt_kwh(u.forecast.max_kwh)}
+
+  p.prose.
+    The observed heating consumption reflects actual meter readings from
+    the Fernwaerme meter. The projected remainder is estimated using the
+    HDD-normalised daily rate derived from the observed data, applied to
+    the HDD weights of the remaining months.
+
+  h3 Cost Breakdown
+
+  table.data-table
+    thead
+      tr
+        th Cost component
+        th.right Min
+        th.right Expected
+        th.right Max
+    tbody
+      tr
+        td Energy cost (consumption x Arbeitspreis)
+        td.right #{fmt_eur(u.forecast_energy_min)}
+        td.right #{fmt_eur(u.forecast_energy_exp)}
+        td.right #{fmt_eur(u.forecast_energy_max)}
+      tr
+        td + Grundpreis (annual base fee)
+        td.right
+        td.right #{fmt_eur(u.base_price_yearly)}
+        td.right
+      tr.total
+        td Total forecast cost
+        td.right #{fmt_eur(u.cost.min_eur)}
+        td.right #{fmt_eur(u.cost.expected_eur)}
+        td.right #{fmt_eur(u.cost.max_eur)}
+
+  p.prose.
+    The Fernwaerme tariff also consists of an Arbeitspreis
+    (#{fmt_price(u.price_per_kwh)}/kWh) and a Grundpreis
+    (#{fmt_eur(u.base_price_yearly)}/year). The Grundpreis for district
+    heating covers the connection and availability of the heating
+    infrastructure, regardless of how much heat is actually consumed.
+
+  h3 Contracted vs. Forecast
+
+  table.data-table
+    thead
+      tr
+        th Contracted (what you pay via Abschlag)
+        th.right Amount
+    tbody
+      tr
+        td Contracted consumption
+        td.right #{fmt_kwh(u.contracted_kwh)}
+      tr
+        td Energy cost at contracted consumption
+        td.right #{fmt_eur(u.contracted_energy_cost)}
+      tr
+        td + Grundpreis (annual base fee)
+        td.right #{fmt_eur(u.base_price_yearly)}
+      tr.total
+        td Total contracted cost
+        td.right #{fmt_eur(u.contracted_total_cost)}
+
+  .callout
+    p.
+      <strong>Understanding district heating contracts:</strong> The
+      contracted consumption of #{fmt_kwh(u.contracted_kwh)} was estimated
+      when the heating contract was set up, typically based on the building's
+      energy performance certificate or historical usage data. The monthly
+      Abschlag is calculated from this estimate. If the flat's actual heating
+      behaviour differs from the estimate (e.g., because of milder winters or
+      different thermostat settings), the actual cost will deviate from the
+      contracted amount.
+
+  h3 Difference (Forecast - Contracted)
+
+  table.data-table
+    thead
+      tr
+        th
+        th.right Min
+        th.right Expected
+        th.right Max
+    tbody
+      tr
+        td Consumption difference
+        td.right #{fmt_diff_kwh(u.diff_kwh_min)}
+        td.right #{fmt_diff_kwh(u.diff_kwh_exp)}
+        td.right #{fmt_diff_kwh(u.diff_kwh_max)}
+      tr
+        td Cost difference
+        td.right #{fmt_diff_eur(u.diff_eur_min)}
+        td.right #{fmt_diff_eur(u.diff_eur_exp)}
+        td.right #{fmt_diff_eur(u.diff_eur_max)}
+      tr
+        td Difference vs. contracted (%)
+        td.right #{fmt_pct(u.diff_pct_min)}
+        td.right #{fmt_pct(u.diff_pct_exp)}
+        td.right #{fmt_pct(u.diff_pct_max)}
+
+  p.prose.
+    A negative difference indicates that the flat is projected to use less
+    heating energy than contracted, which means the Abschlag payments are
+    higher than necessary. At the end of the billing period, the heating
+    provider will settle the difference and issue a refund for the
+    overpayment.
+
+
+//- ============================================================
+//- CONFIGURATION SUMMARY
+//- ============================================================
+
+.page-break
+
+h2 Configuration Summary
+
+p.prose.
+  The following parameters are used in the forecast calculations. These
+  are derived from the actual energy contracts, the billing period, and
+  the physical model parameters (boiler fractions, HDD weights, cold-water
+  temperatures) that drive the seasonal projections.
+
+.config-grid
+  .config-card
+    h4 Billing Period
+    table
+      tr
+        td.label Start date
+        td.value #{billing_start}
+      tr
+        td.label End date
+        td.value #{billing_end_display}
+      tr
+        td.label Duration
+        td.value 12 months
+      tr
+        td.label Tenants
+        td.value #{tenants}
+
+  .config-card
+    h4 Electricity Tariff
+    table
+      tr
+        td.label Provider
+        td.value Naturstrom Premium classic
+      tr
+        td.label Arbeitspreis
+        td.value #{fmt_price(config.electricity.price_per_kwh)} /kWh
+      tr
+        td.label Grundpreis
+        td.value #{fmt_eur(config.electricity.base_price_yearly)} /year
+      tr
+        td.label Contracted consumption
+        td.value #{fmt_kwh(config.electricity.contracted_kwh)}
+
+  .config-card
+    h4 Heating Tariff (Fernwaerme)
+    table
+      tr
+        td.label Arbeitspreis
+        td.value #{fmt_price(config.heating.price_per_kwh)} /kWh
+      tr
+        td.label Grundpreis
+        td.value #{fmt_eur(config.heating.base_price_yearly)} /year
+      tr
+        td.label Contracted consumption
+        td.value #{fmt_kwh(config.heating.contracted_kwh)}
+
+  .config-card
+    h4 Boiler Fractions (Electricity)
+    table
+      tr
+        td.label Minimum
+        td.value #{fmt_bf(config.electricity.boiler_fraction_min)}
+      tr
+        td.label Average
+        td.value #{fmt_bf(config.electricity.boiler_fraction_avg)}
+      tr
+        td.label Maximum
+        td.value #{fmt_bf(config.electricity.boiler_fraction_max)}
+
+.callout-amber
+  p.
+    <strong>About boiler fractions:</strong> The boiler fraction determines
+    what share of total electricity consumption goes to the hot-water boiler
+    vs. the flat base load (appliances, lights, etc.). A higher boiler fraction
+    means more of the electricity bill is seasonal (varying with cold-water
+    inlet temperature), while a lower fraction means more of it is constant.
+    The three scenarios (min/avg/max) capture this uncertainty and produce
+    different forecast centres. The overall Min/Max bounds are assigned by
+    the actual projected value, not by the fraction label.
+
+h3 Monthly Parameters
+
+p.prose.
+  The table below shows the seasonal parameters used for each calendar
+  month. The HDD weight determines how much heating demand is expected
+  in that month (higher = colder = more heating). The cold-water temperature
+  affects the boiler's electricity consumption (colder inlet water requires
+  more energy to heat). The electricity weight combines both effects for the
+  seasonal electricity projection.
+
+table.data-table
+  thead
+    tr
+      th Month
+      th.right HDD Weight
+      th.right Cold Water Temp
+      th.right Electricity Weight
+  tbody
+    each item in monthly_params
+      tr
+        td #{item.month_name}
+        td.right #{item.hdd_weight}
+        td.right #{item.cold_water_temp}
+        td.right #{item.elec_weight}
+
+
+//- ============================================================
+//- METER READINGS
+//- ============================================================
+
+.page-break
+
+h2 Meter Readings
+
+p.prose.
+  The raw meter readings below are the foundation for all forecasts in
+  this report. Each reading records the cumulative meter value at a given
+  date. The delta column shows the consumption between consecutive readings,
+  and the daily rate normalises this to a per-day figure (accounting for
+  varying intervals between readings).
+
+h3 Electricity Readings
+
+table.readings-table
+  thead
+    tr
+      th Date
+      th.right Meter (kWh)
+      th.right Delta (kWh)
+      th.right Days
+      th.right Daily Rate (kWh/d)
+  tbody
+    each row in elec_readings
+      tr
+        td #{row.date}
+        td.right #{row.meter_value}
+        td.right #{row.delta_kwh}
+        td.right #{row.days}
+        td.right #{row.daily_rate}
+
+p.prose.
+  The daily rate trend over time can reveal changes in consumption patterns.
+  A rising daily rate might indicate new appliances or more hot-water usage,
+  while a falling rate could suggest energy-saving measures taking effect.
+  Seasonal variation is also visible: winter readings typically show higher
+  daily rates due to increased boiler usage.
+
+h3 Heating Readings
+
+table.readings-table
+  thead
+    tr
+      th Date
+      th.right Meter (kWh)
+      th.right Delta (kWh)
+      th.right Days
+      th.right Daily Rate (kWh/d)
+  tbody
+    each row in heat_readings
+      tr
+        td #{row.date}
+        td.right #{row.meter_value}
+        td.right #{row.delta_kwh}
+        td.right #{row.days}
+        td.right #{row.daily_rate}
+
+p.prose.
+  Heating readings are strongly seasonal. Expect high daily rates in
+  December through February and near-zero rates in summer. The HDD-based
+  forecast model accounts for this seasonality, so even readings taken
+  during winter are correctly normalised to estimate the full year.
+
+
+//- ============================================================
+//- METHODOLOGY
+//- ============================================================
+
+.page-break
+
+h2 Methodology
+
+p.prose.
+  This section explains the statistical models behind the forecasts. Both
+  the electricity and heating models follow the same principle: derive a
+  normalised daily consumption rate from observed meter readings, then
+  project that rate across the remaining unmetered months using seasonal
+  weights. The key difference is which seasonal model is used.
+
+.methodology-section
+  h4 Electricity Forecast Model
+  p.
+    Daily consumption rate is computed from consecutive meter readings.
+    The rate is split into a flat base component (lighting, appliances)
+    and a seasonal boiler component (water heating). The boiler share is
+    projected using monthly cold-water inlet temperatures: colder water in
+    winter requires more energy to heat, producing a seasonal curve.
+  p.
+    Three boiler-fraction scenarios (min/avg/max) create independent
+    projection centres. The min/max bounds are assigned by actual projected
+    value, not by fraction label -- a higher boiler fraction may project
+    less in a summer-heavy remaining window.
+  p.
+    Rate uncertainty (+/-#{variance_floor_pct_elec}% floor) scales linearly
+    with remaining days. The min/max band combines the lowest/highest
+    projection centre with the rate spread.
+  p.
+    The seasonal projection uses an "annualise-then-slice" model:
+    annual_total = daily_rate * 365, then each month's share =
+    annual_total * weight[month] * covered_days / days_in_month.
+    A full calendar year always totals rate * 365 regardless of
+    boiler fraction. bf=0 is purely linear; bf=1 is fully seasonal;
+    intermediate values interpolate between the two.
+
+.methodology-section
+  h4 Heating (Fernwaerme) Forecast Model
+  p.
+    Observed consumption is distributed across months proportionally
+    to Heating Degree Day (HDD) weights derived from DWD/VDI 3807 data.
+    An HDD-normalised rate (kWh per unit HDD weight per day) is derived
+    from the observed data.
+  p.
+    Remaining months are projected using their HDD weight times the
+    mean rate. Uncertainty (+/-#{variance_floor_pct_heat}% floor on the
+    normalised rate) accumulates linearly across the remaining heated
+    months, producing a wider band for projections further into the future.
+  p.
+    Summer months with near-zero HDD weights contribute very little to
+    the projected total, while winter months dominate the projection.
+
+.methodology-section
+  h4 Variance Model
+  p.
+    Both utilities use a linear variance scaling model. The uncertainty
+    in the daily rate (set at a floor of #{variance_floor_pct_elec}% for
+    electricity and #{variance_floor_pct_heat}% for heating) is applied
+    proportionally to the remaining projection window. The more days that
+    remain to be projected, the wider the confidence band.
+  p.
+    This means forecasts made early in the billing period will have wide
+    Min/Max bands, reflecting genuine uncertainty about future consumption.
+    As meter readings accumulate and the remaining window shrinks, the
+    bands narrow because less of the total is estimated and more is known.
+    At 100% billing progress, the forecast would collapse to a single point
+    equal to observed consumption.
+
+
+//- ============================================================
+//- FOOTER
+//- ============================================================
+
+p.footer-note.
+  Generated by nebenkosten-calc v0.1.0 on #{generated_at}.
+  All monetary values in EUR. Forecasts are estimates based on observed
+  meter readings and may differ from actual billing.
