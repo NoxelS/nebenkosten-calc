@@ -1,0 +1,24 @@
+# Ablesedaten -- meter readings for the shared flat
+# Copy this file to readings.yaml and fill in your actual meter readings.
+#
+# Add a new entry whenever you read the meter.
+# Values are cumulative (total kWh on the meter display, not consumption since last reading).
+# Dates must be in ISO 8601 format (YYYY-MM-DD) and must be in chronological order.
+
+electricity:
+  # Cumulative kWh (Zaehlerstand Strom)
+  - date: "2025-10-01"
+    value: 10000.0    # first reading at contract start
+  - date: "2025-12-15"
+    value: 10750.0    # ~10 kWh/day
+  - date: "2026-02-01"
+    value: 11500.0
+
+heating:
+  # Cumulative kWh (Zaehlerstand Fernwaerme -- convert MWh to kWh if needed: 1 MWh = 1000 kWh)
+  - date: "2025-10-01"
+    value: 5000.0     # first reading at contract start
+  - date: "2025-12-15"
+    value: 7200.0     # heating season: higher consumption
+  - date: "2026-02-01"
+    value: 9000.0

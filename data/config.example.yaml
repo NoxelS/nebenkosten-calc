@@ -1,0 +1,72 @@
+# Nebenkosten configuration
+# Copy this file to config.yaml and adjust to your contract / flat.
+#
+# Billing period: 12 months starting from `start`
+billing_period:
+  start: "2025-10-01"
+
+# Number of tenants sharing costs equally
+tenants: 3
+
+electricity:
+  price_per_kwh: 0.30          # EUR/kWh (Arbeitspreis)
+  base_price_yearly: 120.00    # EUR/year (Grundpreis)
+  # Minimum uncertainty applied to the daily rate before projecting.
+  # Uncertainty scales linearly with remaining days (systematic model, not random noise).
+  # 20% means: the daily rate could be +/-20% higher/lower than observed.
+  variance_floor_pct: 20.0     # +/- percent of mean daily rate (applied linearly over remaining days)
+  contracted_kwh: 3000         # kWh you are currently billed/budgeted for (Jahresverbrauch)
+  # Fraction of total electricity consumption attributed to the electric water boiler.
+  # The boiler load is seasonal (cold water inlet is warmer in summer -> less energy needed).
+  # The remaining fraction is treated as a flat base load (lighting, devices, appliances).
+  # Three scenarios allow the boiler share uncertainty to propagate into the forecast band:
+  #   min  -> less boiler weight -> flatter seasonal curve
+  #   avg  -> central estimate (used for the expected scenario)
+  #   max  -> more boiler weight -> stronger seasonality
+  boiler_fraction_min: 0.50
+  boiler_fraction_avg: 0.70
+  boiler_fraction_max: 0.85
+
+# Monthly mean cold-water inlet temperature (deg C) for the electric water boiler.
+# Based on standard German groundwater temperature profile (DWD / DVGW W 551).
+# Used to derive a normalised seasonal electricity weight per month:
+#   weight[m] proportional to (hot_water_target_temp - cold_water_temp[m])
+# Lower cold-water temp in winter -> more energy needed -> higher weight.
+cold_water_temps:
+  january:    7.0
+  february:   7.0
+  march:      9.0
+  april:     11.0
+  may:       13.0
+  june:      15.0
+  july:      17.0
+  august:    17.0
+  september: 14.0
+  october:   12.0
+  november:   9.0
+  december:   7.5
+
+heating:
+  price_per_kwh: 0.18          # EUR/kWh (Arbeitspreis)
+  base_price_yearly: 200.00    # EUR/year (Grundpreis)
+  # Same linear scaling model: 20% uncertainty on the HDD-normalised rate,
+  # accumulated proportionally over the remaining heated months.
+  variance_floor_pct: 20.0     # +/- percent of mean HDD-normalised rate (applied linearly)
+  contracted_kwh: 12000        # kWh you are currently billed/budgeted for
+
+# Standard German monthly HDD (Heizgradtage) distribution.
+# Values are relative weights normalized to sum to 1.0.
+# Source: DWD/VDI 3807 typical German residential distribution.
+hdd_weights:
+  january:   0.170
+  february:  0.150
+  march:     0.120
+  april:     0.070
+  may:       0.030
+  june:      0.005
+  july:      0.003
+  august:    0.003
+  september: 0.029
+  october:   0.080
+  november:  0.130
+  december:  0.160
